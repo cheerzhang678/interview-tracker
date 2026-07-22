@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f7f1e6;
+  --surface: #fbf7ee;
+  --surface-2: #f0e9d8;
+  --border: #e5dcc7;
+  --ink: #1a1a1a;
+  --ink-muted: #8a8272;
+  --accent: #c9481f;
+  --accent-soft: #d97757;
+
+  --pill-warn-bg: #f5e5b8;
+  --pill-warn-fg: #8a6a1e;
+  --pill-pass-bg: #d9e3d1;
+  --pill-pass-fg: #4c6a3e;
+  --pill-offer-bg: #f2c9a8;
+  --pill-offer-fg: #8a3e1e;
+  --pill-drop-bg: #e5dcc7;
+  --pill-drop-fg: #6b6455;
+
+  color-scheme: light;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: theme('fontFamily.sans');
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--surface-2); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Dialog backdrop */
+.dialog-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(28, 22, 12, 0.32);
+  backdrop-filter: blur(2px);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 50;
+}
